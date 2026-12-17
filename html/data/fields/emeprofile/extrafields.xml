@@ -33,6 +33,14 @@
       <language id="es"><![CDATA[WhatsApp habilitado]]></language>
     </name>
   </property>
+    <property id="whatsappphonenumber" index="true" keyword="true" editable="true" stored="true" indextype="not_analyzed">
+    <name>
+      <language id="en"><![CDATA[WhatsApp Phone Number]]></language>
+      <language id="de"><![CDATA[WhatsApp-Telefonnummer]]></language>
+      <language id="fr"><![CDATA[Numéro de téléphone WhatsApp]]></language>
+      <language id="es"><![CDATA[Número de teléfono de WhatsApp]]></language>
+    </name>
+  </property>
   <property id="jobtitle" index="true" editable="true" stored="true">New 
     <name>
       <language id="en"><![CDATA[Job Title]]></language>
