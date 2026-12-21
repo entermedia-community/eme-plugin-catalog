@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<properties beanname="dataSearcher">
+  <property id="id" index="true" editable="true" stored="true" internalfield="true">
+    <name>
+      <language id="en"><![CDATA[Id]]></language>
+      <language id="es"><![CDATA[Id]]></language>
+    </name>
+  </property>
+  <property id="date" index="true" editable="true" datatype="date" stored="true">
+    <name>
+      <language id="en"><![CDATA[Date]]></language>
+      <language id="es"><![CDATA[Fecha]]></language>
+    </name>
+  </property>
+  <property id="location" index="true" editable="true" datatype="list" stored="true" listid="cblocation">
+    <name>
+      <language id="en"><![CDATA[Location]]></language>
+      <language id="es"><![CDATA[Sucursal]]></language>
+    </name>
+  </property>
+  <property id="amount" index="true" editable="true" datatype="double" stored="true">
+    <name>
+      <language id="en"><![CDATA[Amount]]></language>
+      <language id="es"><![CDATA[Monto]]></language>
+    </name>
+  </property>
+  <property id="currency" index="true" editable="true" stored="true" defaultvalue="GTQ">
+    <name>
+      <language id="en"><![CDATA[Currency]]></language>
+      <language id="es"><![CDATA[Moneda]]></language>
+    </name>
+  </property>
+  <property id="category" index="true" editable="true" datatype="list" stored="true" listid="cbcategory">
+    <name>
+      <language id="en"><![CDATA[Category]]></language>
+      <language id="es"><![CDATA[Categoría]]></language>
+    </name>
+  </property>
+  <property id="vendor" index="true" editable="true" stored="true">
+    <name>
+      <language id="en"><![CDATA[Vendor]]></language>
+      <language id="es"><![CDATA[Proveedor]]></language>
+    </name>
+  </property>
+  <property id="paymentmethod" index="true" editable="true" datatype="list" stored="true" listid="cbpaymentmethod">
+    <name>
+      <language id="en"><![CDATA[Payment Method]]></language>
+      <language id="es"><![CDATA[Método de pago]]></language>
+    </name>
+  </property>
+  <property id="paidby" index="true" editable="true" stored="true">
+    <name>
+      <language id="en"><![CDATA[Paid By]]></language>
+      <language id="es"><![CDATA[Pagado por]]></language>
+    </name>
+  </property>
+  <property id="receipt" index="true" editable="true" stored="true" indextype="not_analyzed">
+    <name>
+      <language id="en"><![CDATA[Receipt Photo]]></language>
+      <language id="es"><![CDATA[Foto de recibo]]></language>
+    </name>
+  </property>
+  <property id="hasinvoice" index="true" editable="true" datatype="boolean" stored="true">
+    <name>
+      <language id="en"><![CDATA[Has Invoice (Factura)]]></language>
+      <language id="es"><![CDATA[Tiene factura]]></language>
+    </name>
+  </property>
+  <property id="notes" index="true" editable="true" stored="true">
+    <name>
+      <language id="en"><![CDATA[Notes]]></language>
+      <language id="es"><![CDATA[Notas]]></language>
+    </name>
+  </property>
+  <property id="quantity" index="true" editable="true" datatype="double" stored="true">
+    <name>
+      <language id="en"><![CDATA[Quantity]]></language>
+      <language id="es"><![CDATA[Cantidad]]></language>
+    </name>
+  </property>
+  <property id="unit" index="true" editable="true" stored="true">
+    <name>
+      <language id="en"><![CDATA[Unit]]></language>
+      <language id="es"><![CDATA[Unidad]]></language>
+    </name>
+  </property>
+  <property id="needsreview" index="true" editable="true" datatype="boolean" stored="true">
+    <name>
+      <language id="en"><![CDATA[Needs Review]]></language>
+      <language id="es"><![CDATA[Requiere revisión]]></language>
+    </name>
+  </property>
+  <property id="expenseapprovedby" index="true" editable="true" stored="true">
+    <name>
+      <language id="en"><![CDATA[Approved By]]></language>
+      <language id="es"><![CDATA[Aprobado por]]></language>
+    </name>
+  </property>
+  <property id="approveddate" index="true" editable="true" datatype="date" stored="true">
+    <name>
+      <language id="en"><![CDATA[Approved Date]]></language>
+      <language id="es"><![CDATA[Fecha de aprobación]]></language>
+    </name>
+  </property>
+  <property id="expensesource" index="true" editable="true" datatype="list" stored="true" listid="cbsources">
+    <name>
+      <language id="en"><![CDATA[Source]]></language>
+      <language id="es"><![CDATA[Origen]]></language>
+    </name>
+  </property>
+</properties>
