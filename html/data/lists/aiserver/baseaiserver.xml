@@ -46,4 +46,38 @@
   <data id="opencode" connectionbean="httpConnection" serverroot="http://127.0.0.1:49374" serverapikey="b3BlbmNvZGU6RlBzbC0xc2MtcmVHUHBsZENkU0tnT2tnbXNYMzFnLWNGb19JbGRYUlpBYw==" aiservertype="harness"> 
     <name><![CDATA[AI: OpenCode Harness Server]]></name> 
   </data>  
+  <data id="llamatA" connectionbean="llamaOpenAiConnection" modelname="Qwen3-14B-Q4_K_S.gguf" serverroot="http://llama-a" serverpathprefix="/v1" serverapikey="oispfTa5949NAsd939D02787VmppuwbDQLa1xrWB6nn" monitorspeed="true" aiservertype="thinking"> 
+    <name><![CDATA[AI: Entity Classification Server]]></name> 
+  </data>  
+  <data id="embedA" connectionbean="httpConnection" modelname="BAAI/bge-m3" serverroot="http://misc-a:4600" serverapikey="YOUR_SECRET_TOKEN" monitorspeed="true" aiservertype="embedding"> 
+    <name> 
+      <language id="en"><![CDATA[Document Embedding]]></language>  
+      <language id="de"><![CDATA[Dokumenten-Einbettung]]></language>
+      <language id="fr"><![CDATA[Intégration du document]]></language>
+      <language id="es"><![CDATA[Incrustación de documentos]]></language>
+    </name> 
+  </data>  
+  <data id="embedB" connectionbean="httpConnection" modelname="BAAI/bge-m3" serverroot="http://misc-b:4600" serverapikey="YOUR_SECRET_TOKEN" monitorspeed="true" aiservertype="embedding"> 
+    <name> 
+      <language id="en"><![CDATA[Document Embedding]]></language>  
+      <language id="de"><![CDATA[Dokumenten-Einbettung]]></language>
+      <language id="fr"><![CDATA[Intégration du document]]></language>
+      <language id="es"><![CDATA[Incrustación de documentos]]></language>
+    </name> 
+  </data>  
+  <data id="transcriberA" connectionbean="httpConnection" serverroot="http://misc-a:5600" serverapikey="demo" monitorspeed="true" aiservertype="transcribe"> 
+    <name><![CDATA[AI: Transcriber Server]]></name> 
+  </data>  
+  <data id="translateA" connectionbean="httpConnection" serverroot="http://misc-a:8600" serverapikey="demo" monitorspeed="true" aiservertype="translate"> 
+    <name><![CDATA[AI: Translate Server]]></name> 
+  </data>  
+  <data id="transcriberB" connectionbean="httpConnection" serverroot="http://misc-b:5600" serverapikey="demo" monitorspeed="true" aiservertype="transcribe"> 
+    <name><![CDATA[AI: Transcriber Server]]></name> 
+  </data>  
+  <data id="translateB" connectionbean="httpConnection" serverroot="http://misc-b:8600" serverapikey="demo" monitorspeed="true" aiservertype="translate"> 
+    <name><![CDATA[AI: Translate Server]]></name> 
+  </data>  
+  <data id="llamavA" connectionbean="llamaVisionConnection" modelname="unsloth_Qwen3-VL-8B-Instruct-GGUF_Qwen3-VL-8B-Instruct-Q4_K_M.gguf" serverroot="http://llama-a" serverapikey="oispfTa5949NAsd939D02787VmppuwbDQLa1xrWB6nn" monitorspeed="true" aiservertype="vision"> 
+    <name><![CDATA[AI: Generate Markdown]]></name> 
+  </data>  
 </root>
