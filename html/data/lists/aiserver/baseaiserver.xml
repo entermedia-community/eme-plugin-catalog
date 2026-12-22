@@ -46,7 +46,7 @@
   <data id="opencode" connectionbean="httpConnection" serverroot="http://127.0.0.1:49374" serverapikey="b3BlbmNvZGU6RlBzbC0xc2MtcmVHUHBsZENkU0tnT2tnbXNYMzFnLWNGb19JbGRYUlpBYw==" aiservertype="harness"> 
     <name><![CDATA[AI: OpenCode Harness Server]]></name> 
   </data>  
-  <data id="llamatA" connectionbean="llamaOpenAiConnection" modelname="Qwen3-14B-Q4_K_S.gguf" serverroot="http://llama-a" serverpathprefix="/v1" serverapikey="oispfTa5949NAsd939D02787VmppuwbDQLa1xrWB6nn" monitorspeed="true" aiservertype="thinking"> 
+  <data id="llamatA" connectionbean="llamaOpenAiConnection" modelname="Qwen3-14B-Q4_K_S.gguf" serverroot="http://llama-a:7600" serverpathprefix="/v1" serverapikey="oispfTa5949NAsd939D02787VmppuwbDQLa1xrWB6nn" monitorspeed="true" aiservertype="thinking"> 
     <name><![CDATA[AI: Entity Classification Server]]></name> 
   </data>  
   <data id="embedA" connectionbean="httpConnection" modelname="BAAI/bge-m3" serverroot="http://misc-a:4600" serverapikey="YOUR_SECRET_TOKEN" monitorspeed="true" aiservertype="embedding"> 
@@ -77,7 +77,7 @@
   <data id="translateB" connectionbean="httpConnection" serverroot="http://misc-b:8600" serverapikey="demo" monitorspeed="true" aiservertype="translate"> 
     <name><![CDATA[AI: Translate Server]]></name> 
   </data>  
-  <data id="llamavA" connectionbean="llamaVisionConnection" modelname="unsloth_Qwen3-VL-8B-Instruct-GGUF_Qwen3-VL-8B-Instruct-Q4_K_M.gguf" serverroot="http://llama-a" serverapikey="oispfTa5949NAsd939D02787VmppuwbDQLa1xrWB6nn" monitorspeed="true" aiservertype="vision"> 
+  <data id="llamavA" connectionbean="llamaVisionConnection" modelname="unsloth_Qwen3-VL-8B-Instruct-GGUF_Qwen3-VL-8B-Instruct-Q4_K_M.gguf" serverroot="http://llama-a:7600" serverapikey="oispfTa5949NAsd939D02787VmppuwbDQLa1xrWB6nn" monitorspeed="true" aiservertype="vision"> 
     <name><![CDATA[AI: Generate Markdown]]></name> 
   </data>  
 
