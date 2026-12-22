@@ -44,5 +44,11 @@
       <![CDATA[Face Detect]]>
     </name>
   </data>
+
+    <data id="metagraphapi">
+    <name>
+      <![CDATA[Meta Graph]]>
+    </name>
+  </data>
   
 </data>
