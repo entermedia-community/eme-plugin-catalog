@@ -1,8 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-
-<properties>
-  <property id="main">Main Bakery</property>
-  <property id="panna">Panajachel</property>
-  <property id="tzununa">Tzununa</property>
-  <property id="kiosk">Kiosk (future)</property>
-</properties>
