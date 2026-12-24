@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<properties beanname="dataSearcher">
+  <property id="id" index="true" editable="true" stored="true" internalfield="true">
+    <name>
+      <language id="en"><![CDATA[Id]]></language>
+      <language id="es"><![CDATA[Id]]></language>
+    </name>
+  </property>
+  <property id="date" index="true" editable="true" datatype="date" stored="true">
+    <name>
+      <language id="en"><![CDATA[Date]]></language>
+      <language id="es"><![CDATA[Fecha]]></language>
+    </name>
+  </property>
+  <property id="location" index="true" editable="true" datatype="list" stored="true" listid="cblocation">
+    <name>
+      <language id="en"><![CDATA[Location]]></language>
+      <language id="es"><![CDATA[Sucursal]]></language>
+    </name>
+  </property>
+  <property id="product" index="true" editable="true" stored="true">
+    <name>
+      <language id="en"><![CDATA[Product or Ingredient]]></language>
+      <language id="es"><![CDATA[Producto o insumo]]></language>
+    </name>
+  </property>
+  <property id="quantity" index="true" editable="true" datatype="double" stored="true">
+    <name>
+      <language id="en"><![CDATA[Quantity]]></language>
+      <language id="es"><![CDATA[Cantidad]]></language>
+    </name>
+  </property>
+  <property id="unit" index="true" editable="true" stored="true">
+    <name>
+      <language id="en"><![CDATA[Unit]]></language>
+      <language id="es"><![CDATA[Unidad]]></language>
+    </name>
+  </property>
+  <property id="reason" index="true" editable="true" datatype="list" stored="true" listid="cblossreason">
+    <name>
+      <language id="en"><![CDATA[Reason]]></language>
+      <language id="es"><![CDATA[Motivo]]></language>
+    </name>
+  </property>
+  <property id="estimatedvalue" index="true" editable="true" datatype="double" stored="true">
+    <name>
+      <language id="en"><![CDATA[Estimated Value]]></language>
+      <language id="es"><![CDATA[Valor estimado]]></language>
+    </name>
+  </property>
+  <property id="photo" index="true" editable="true" stored="true" indextype="not_analyzed">
+    <name>
+      <language id="en"><![CDATA[Photo]]></language>
+      <language id="es"><![CDATA[Foto]]></language>
+    </name>
+  </property>
+  <property id="notes" index="true" editable="true" stored="true">
+    <name>
+      <language id="en"><![CDATA[Notes]]></language>
+      <language id="es"><![CDATA[Notas]]></language>
+    </name>
+  </property>
+</properties>

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<properties beanname="dataSearcher">
+  <property id="id" index="true" editable="true" stored="true" internalfield="true">
+    <name>
+      <language id="en"><![CDATA[Id]]></language>
+      <language id="es"><![CDATA[Id]]></language>
+    </name>
+  </property>
+  <property id="item" index="true" editable="true" stored="true">
+    <name>
+      <language id="en"><![CDATA[Item]]></language>
+      <language id="es"><![CDATA[Artículo]]></language>
+    </name>
+  </property>
+  <property id="date" index="true" editable="true" datatype="date" stored="true">
+    <name>
+      <language id="en"><![CDATA[Date]]></language>
+      <language id="es"><![CDATA[Fecha]]></language>
+    </name>
+  </property>
+  <property id="location" index="true" editable="true" datatype="list" stored="true" listid="cblocation">
+    <name>
+      <language id="en"><![CDATA[Location]]></language>
+      <language id="es"><![CDATA[Sucursal]]></language>
+    </name>
+  </property>
+  <property id="quantitychange" index="true" editable="true" datatype="double" stored="true">
+    <name>
+      <language id="en"><![CDATA[Quantity Change]]></language>
+      <language id="es"><![CDATA[Cambio de cantidad]]></language>
+    </name>
+  </property>
+  <property id="movetype" index="true" editable="true" datatype="list" stored="true" listid="cbmovementtype">
+    <name>
+      <language id="en"><![CDATA[Movement Type]]></language>
+      <language id="es"><![CDATA[Tipo de movimiento]]></language>
+    </name>
+  </property>
+  <property id="notes" index="true" editable="true" stored="true">
+    <name>
+      <language id="en"><![CDATA[Notes]]></language>
+      <language id="es"><![CDATA[Notas]]></language>
+    </name>
+  </property>
+</properties>

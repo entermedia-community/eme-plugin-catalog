@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<properties>
+  <property id="cash">Cash</property>
+  <property id="pettycash">Petty cash</property>
+  <property id="card">Card</property>
+  <property id="transfer">Transfer</property>
+  <property id="credit">Credit/Line of credit</property>
+</properties>

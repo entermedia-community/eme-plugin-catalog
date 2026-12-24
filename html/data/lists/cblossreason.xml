@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<properties>
+  <property id="expired">Expired</property>
+  <property id="burned">Burned</property>
+  <property id="dropped">Dropped</property>
+  <property id="returned">Returned</property>
+  <property id="unsold">Unsold</property>
+  <property id="theftunknown">Theft/Unknown</property>
+</properties>
