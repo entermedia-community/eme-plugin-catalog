@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<properties beanname="dataSearcher">
+  <property id="id" index="true" editable="true" stored="true" internalfield="true">
+    <name>
+      <language id="en"><![CDATA[Id]]></language>
+      <language id="es"><![CDATA[Id]]></language>
+    </name>
+  </property>
+  <property id="username" index="true" editable="true" stored="true" indextype="not_analyzed">
+    <name>
+      <language id="en"><![CDATA[Username]]></language>
+      <language id="es"><![CDATA[Usuario]]></language>
+    </name>
+  </property>
+  <property id="role" index="true" editable="true" datatype="list" stored="true" listid="cbrolelevel">
+    <name>
+      <language id="en"><![CDATA[Role]]></language>
+      <language id="es"><![CDATA[Rol]]></language>
+    </name>
+  </property>
+  <property id="fullname" index="true" editable="true" stored="true">
+    <name>
+      <language id="en"><![CDATA[Full Name]]></language>
+      <language id="es"><![CDATA[Nombre completo]]></language>
+    </name>
+  </property>
+</properties>
