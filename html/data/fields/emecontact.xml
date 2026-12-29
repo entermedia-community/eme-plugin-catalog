@@ -1,24 +1,29 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<properties beanname="dataSearcher"> 
+<properties beanname="dataSearcher">
   <property id="emeaiprofessional" index="true" datatype="list" editable="true" stored="true" viewtype="entity">New 
-    <name> 
-      <language id="en"><![CDATA[AiProfessional]]></language> 
-    </name> 
-  </property>  
-  <property id="email" index="true" datatype="text" editable="true" stored="true" keyword="false">New 
-    <name> 
-      <language id="en"><![CDATA[Email]]></language> 
-    </name> 
-  </property>  
+    <name>
+      <language id="en"><![CDATA[AiProfessional]]></language>
+    </name>
+  </property>
+  <property id="email" index="true" datatype="text" editable="true" stored="true" keyword="false" indextype="not_analyzed">New 
+    <name>
+      <language id="en"><![CDATA[Email]]></language>
+    </name>
+  </property>
   <property id="phonenumber" index="true" datatype="text" editable="true" stored="true" keyword="false">New 
-    <name> 
-      <language id="en"><![CDATA[Phone Number]]></language> 
-    </name> 
-  </property>  
+    <name>
+      <language id="en"><![CDATA[Phone Number]]></language>
+    </name>
+  </property>
   <property id="clientstatus" index="true" datatype="text" editable="true" stored="true" keyword="false">New 
-    <name> 
-      <language id="en"><![CDATA[Client Status]]></language> 
-    </name> 
-  </property> 
+    <name>
+      <language id="en"><![CDATA[Client Status]]></language>
+    </name>
+  </property>
+  <property id="owner" index="false" editable="true" stored="true" datatype="list" type="list" listid="user">New
+    <name>
+      <language id="en"><![CDATA[Owner]]></language>
+    </name>
+  </property>
 </properties>
