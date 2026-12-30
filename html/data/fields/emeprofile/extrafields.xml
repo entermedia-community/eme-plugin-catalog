@@ -81,4 +81,10 @@
       <language id="fr"><![CDATA[Catégorie]]></language>
     </name>
   </property>
+
+  <property id="startup_scenario" index="true" editable="true" stored="true" deleted="false" searchtype="comment">New 
+    <name> 
+      <language id="en"><![CDATA[Function path]]></language>
+    </name>
+  </property>
 </properties>
