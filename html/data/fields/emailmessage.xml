@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- Mail from and to contacts, copied from the mailbox of each user. Only the owner can search it: emailmessageSearchSecurity -->
+<properties beanname="dataSearcher">
+  <property id="id" index="true" stored="true" editable="false" internalfield="true">
+    <name>
+      <language id="en"><![CDATA[Id]]></language>
+    </name>
+  </property>
+  <property id="name" index="true" stored="true" editable="false">
+    <name>
+      <language id="en"><![CDATA[Subject]]></language>
+    </name>
+  </property>
+  <property id="owner" index="true" stored="true" editable="false" viewtype="user" datatype="list" listid="user">
+    <name>
+      <language id="en"><![CDATA[User]]></language>
+    </name>
+  </property>
+  <property id="mailaccount" index="true" stored="true" editable="false" indextype="not_analyzed">
+    <name>
+      <language id="en"><![CDATA[Mail Account]]></language>
+    </name>
+  </property>
+  <property id="emaildirection" index="true" stored="true" editable="false" datatype="list" listid="emaildirection">
+    <name>
+      <language id="en"><![CDATA[Direction]]></language>
+    </name>
+  </property>
+  <property id="emecontact" index="true" stored="true" editable="false" viewtype="multiselect" datatype="list" listid="emecontact">
+    <name>
+      <language id="en"><![CDATA[Contacts]]></language>
+    </name>
+  </property>
+  <property id="date" index="true" stored="true" editable="false" viewtype="datetime" datatype="date">
+    <name>
+      <language id="en"><![CDATA[Date]]></language>
+    </name>
+  </property>
+  <property id="fromaddress" index="true" stored="true" editable="false">
+    <name>
+      <language id="en"><![CDATA[From]]></language>
+    </name>
+  </property>
+  <property id="toaddress" index="true" stored="true" editable="false">
+    <name>
+      <language id="en"><![CDATA[To]]></language>
+    </name>
+  </property>
+  <property id="ccaddress" index="true" stored="true" editable="false">
+    <name>
+      <language id="en"><![CDATA[Cc]]></language>
+    </name>
+  </property>
+  <property id="messagetext" index="true" stored="true" editable="false" viewtype="textarea">
+    <name>
+      <language id="en"><![CDATA[Message]]></language>
+    </name>
+  </property>
+  <property id="messagehtml" index="true" stored="true" editable="false" viewtype="html">
+    <name>
+      <language id="en"><![CDATA[Formatted Message]]></language>
+    </name>
+  </property>
+  <property id="attachmentnames" index="true" stored="true" editable="false" viewtype="textarea">
+    <name>
+      <language id="en"><![CDATA[Attachments]]></language>
+    </name>
+  </property>
+  <property id="messageid" index="true" stored="true" editable="false" internalfield="true">
+    <name>
+      <language id="en"><![CDATA[Message-ID]]></language>
+    </name>
+  </property>
+  <property id="mailboxid" index="true" stored="true" editable="false" internalfield="true">
+    <name>
+      <language id="en"><![CDATA[Place in the Mailbox]]></language>
+    </name>
+  </property>
+</properties>
